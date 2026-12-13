@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Notebook Pro 15",
+        "description": "Notebook para uso profissional",
+        "categoryId": 2,
+        "price": 4599.9,
+        "stock": 100
+    },
+    {
+        "name": "Mouse Wireless Ergo",
+        "description": "Mouse sem fios com design ergonómico",
+        "categoryId": 2,
+        "price": 129.9,
+        "stock": 80
+    },
+    {
+        "name": "Teclado Mecânico RGB",
+        "description": "Teclado mecânico com iluminação RGB",
+        "categoryId": 2,
+        "price": 349.9,
+        "stock": 45
+    },
+    {
+        "name": "Monitor UltraWide 29",
+        "description": "Monitor ultrawide para produtividade",
+        "categoryId": 2,
+        "price": 1899.0,
+        "stock": 25
+    },
+    {
+        "name": "Headset Gamer Surround",
+        "description": "Headset com áudio surround e microfone integrado",
+        "categoryId": 2,
+        "price": 499.9,
+        "stock": 60
+    },
+    {
+        "name": "Webcam Full HD",
+        "description": "Webcam Full HD para reuniões e videochamadas",
+        "categoryId": 2,
+        "price": 279.9,
+        "stock": 35
+    },
+    {
+        "name": "SSD Externo 1TB",
+        "description": "Unidade SSD externa com capacidade de 1TB",
+        "categoryId": 2,
+        "price": 599.9,
+        "stock": 50
+    },
+    {
+        "name": "Cadeira Office Comfort",
+        "description": "Cadeira de escritório com apoio lombar ajustável",
+        "categoryId": 2,
+        "price": 1199.0,
+        "stock": 18
+    },
+    {
+        "name": "Tablet Pro 11",
+        "description": "Tablet para trabalho, estudo e entretenimento",
+        "categoryId": 2,
+        "price": 2499.9,
+        "stock": 30
+    },
+    {
+        "name": "Hub USB-C 7 em 1",
+        "description": "Hub USB-C com sete portas para periféricos",
+        "categoryId": 2,
+        "price": 189.9,
+        "stock": 70
+    }
+]
